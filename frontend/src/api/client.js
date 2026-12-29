@@ -5,7 +5,7 @@
 // instead of being hardcoded per component, as it was previously.
 
 export const API_BASE =
-  process.env.REACT_APP_API_BASE || "http://localhost/ResourceHub-1/backend";
+  process.env.REACT_APP_API_BASE || "https://resourcehub-copy.ethiodeploy.app";
 
 const TOKEN_KEY = "rh_token";
 const USER_KEY = "rh_user";

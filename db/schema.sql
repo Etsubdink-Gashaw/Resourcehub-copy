@@ -6,11 +6,7 @@
 
 CREATE DATABASE IF NOT EXISTS resourcehub
   DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci;
-USE resourcehub;
-
--- ---------------------------------------------------------------------------
--- Existing tables (created when missing; live installations keep their rows)
--- ---------------------------------------------------------------------------
+USE a_cmy8otll803vw01pdkt8jqyob;
 
 CREATE TABLE IF NOT EXISTS login (
   id INT AUTO_INCREMENT PRIMARY KEY,

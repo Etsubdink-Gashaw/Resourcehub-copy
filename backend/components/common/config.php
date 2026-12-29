@@ -28,6 +28,7 @@ function rh_config() {
                 'dbname'   => ($testDbName !== false && $testDbName !== '')
                     ? $testDbName
                     : (isset($db['dbname']) ? $db['dbname'] : 'resourcehub'),
+                'port' => isset($db['port']) ? $db['port'] : 3306,
                 'username' => isset($db['username']) ? $db['username'] : 'root',
                 'password' => isset($db['password']) ? $db['password'] : '',
             ],

@@ -1,11 +1,4 @@
--- ResourceHub database schema (source of truth for MySQL `resourcehub`).
---
--- Safe to run repeatedly on an existing database: new columns, indexes,
--- and tables are added only when missing, and existing rows survive.
--- Applied with: mysql -u root resourcehub < db/schema.sql
 
-CREATE DATABASE IF NOT EXISTS resourcehub
-  DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci;
 USE a_cmy8otll803vw01pdkt8jqyob;
 
 CREATE TABLE IF NOT EXISTS login (
